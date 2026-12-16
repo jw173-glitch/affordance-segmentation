@@ -1,0 +1,8 @@
+torch>=2.3
+torchvision
+segmentation-models-pytorch>=0.3
+scipy
+numpy
+pillow
+matplotlib
+opencv-python-headless

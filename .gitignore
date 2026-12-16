@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# training outputs and checkpoints
+runs/
+*.pt
+*.pth
+
+# dataset (download separately, see README)
+data/
+part-affordance-dataset/
+*.tar.gz
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
