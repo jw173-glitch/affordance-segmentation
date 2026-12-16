@@ -2,7 +2,7 @@
 
 Can a segmentation model find the functional parts of a tool (handle, blade, head) on object categories it never saw during training, and does it help to stop the model from relying on color?
 
-This repository contains the training and evaluation code I wrote for a five-person group project in CMU 18-794 (Introduction to Deep Learning and Pattern Recognition for Computer Vision, Fall 2026). The code here covers the baseline, the appearance augmentations A1–A3 with paired consistency training, evaluation, and the diagnostics. The data split and the class-guided augmentations (A4/A5) were done by teammates and are not included.
+This repository contains the training and evaluation code I wrote for a five-person group project. The code here covers the baseline, the appearance augmentations A1–A3 with paired consistency training, evaluation, and the diagnostics. The data split and the class-guided augmentations (A4/A5) were done by teammates and are not included.
 
 ## Task
 
